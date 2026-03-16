@@ -44,6 +44,7 @@ main {
 /* 배송안내 박스 */
 .arrival-detail-box {
   width: 90%;
+  max-width: inherit;
   position: relative;
   border: 1.5px solid black;
   padding: 1.5rem;
