@@ -1,0 +1,191 @@
+main {
+  letter-spacing: -0.02rem;
+}
+
+/* 전체 레이아웃  */
+.delivery-sec {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.delivery-sec__title {
+  display: flex;
+  align-items: center;
+  height: 50px;
+}
+
+.delivery-sec__status {
+  padding-left: 26px;
+  position: relative;
+}
+
+/* 딜리버리 아이콘 */
+.delivery-sec__status::before {
+  position: absolute;
+  content: "";
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: url(../img/delivery_car.wabp) center / contain;
+}
+
+/* 배송안내 버튼 */
+.info-btn {
+  width: 14px;
+  height: 14px;
+  background: url(../img/open.webp) center / cover;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* 배송안내 박스 */
+.arrival-detail-box {
+  width: 90%;
+  position: relative;
+  border: 1.5px solid black;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  display: none;
+}
+.arrival-detail-box.open {
+  background: #fff;
+  position: absolute;
+  display: block;
+}
+
+.arrival-detail-box__title {
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.arrival-detail-desc {
+  width: 90%;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  padding-left: 10px;
+  position: relative;
+}
+
+/* 배송안내 설명 앞머리 */
+.arrival-detail-desc::before {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  content: "";
+  display: block;
+  width: 2px;
+  height: 2px;
+  background: gray;
+}
+
+.arrival-detail-desc:last-child {
+  margin-bottom: 0px;
+}
+/* 배송안내 닫기 */
+.close-btn {
+  position: absolute;
+  right: 1.2rem;
+  top: 1.3rem;
+  width: 20px;
+  height: 20px;
+  background: url(../img/close.webp) center / cover;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* 배송 확률 */
+.chance-box {
+  border: 1px solid lightgray;
+}
+.chance-box__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgb(242, 242, 242, 0.5);
+}
+
+.chance-box__summary {
+  padding: 1rem;
+  font-weight: 800;
+}
+
+/* 토글 버튼 */
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  padding-right: 1rem;
+  gap: 2px;
+}
+.toggle-btn-img {
+  opacity: 0.5;
+  width: 10px;
+  height: 10px;
+  transform: rotate(90deg);
+}
+.toggle-btn-img.open {
+  transform: rotate(-90deg);
+}
+
+.chance-box__date-box {
+  display: none;
+}
+.chance-box__date-box.open {
+  display: block;
+  border-top: 1px solid lightgray;
+  padding-top: 1rem;
+}
+
+.arrival-date-list {
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+/* 확률바 */
+.arrival-date-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.arrival-bar {
+  width: 65%;
+  background: rgb(211, 211, 211, 0.5);
+  height: 4px;
+  border-radius: 10px;
+}
+.arrival-date-item > .arrival-bar > .arrival-bar-fill {
+  border-radius: 10px;
+  height: 4px;
+}
+.arrival-date-item > .arrival-bar > .arrival-bar-fill.percent-76 {
+  width: 76%;
+  background: lightgray;
+}
+.arrival-date-item > .arrival-bar > .arrival-bar-fill.percent-26 {
+  width: 26%;
+  background: lightgray;
+}
+.arrival-date-item.point {
+  color: rgb(0, 129, 234);
+  font-weight: 500;
+}
+.arrival-date-item.point > .arrival-bar > .arrival-bar-fill {
+  width: 86%;
+  background: rgb(0, 129, 234);
+}
+
+/* 공지 */
+.arrival-note {
+  font-size: 0.8rem;
+  color: gray;
+  font-weight: 500;
+  margin-top: 1rem;
+  border-top: 1px solid rgb(211, 211, 211, 0.5);
+  padding: 1rem;
+}
