@@ -1,0 +1,57 @@
+.tab-inner {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.tab-list {
+  display: flex;
+  width: 100%;
+}
+
+.tab-item {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.tab-item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 18px;
+  background-color: var(--color-gray);
+}
+
+.tab-item:last-child::after {
+  display: none;
+}
+
+//탭 버튼
+.tab-button {
+  padding: 0.4rem 2.2rem;
+  border-radius: 100px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tab-button.active {
+  background: var(--color-btn);
+  color: var(--font-right);
+  font-weight: 700;
+  letter-spacing: -0.05rem;
+}
+
+//패널
+.product-inner {
+  display: none;
+}
+
+.product-inner.active {
+  display: block;
+}

@@ -1,0 +1,80 @@
+// 지마켓 폰트
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff")
+    format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff")
+    format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff")
+    format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+// 폰트 변수 설정
+$font-gmarket: "GMarketSans", sans-serif;
+$font-normal: sans-serif;
+
+.font-gmarket {
+  font-family: $font-gmarket;
+}
+
+// 색상 변수
+.smile-fresh {
+  --color-btn: #00c73c;
+  --color-desc: #00c73c;
+  --color-banner-bg: linear-gradient(90deg, #3a8fff 0%, #00c32d 100%);
+}
+.smile-delivery {
+  --color-btn: #0b0072;
+  --color-desc: #29c1fd;
+  --color-banner-bg: #3a8fff;
+}
+//전체 색상 변수
+:root {
+  --color-gray: #dfdfdf;
+  --color-darkgray: #adadad;
+  --color-darkdeepgray: #747474;
+  --color-red: #d60000;
+  --font-right: #fff;
+  --font-brand: #0459d8;
+}
+
+// 반응형 브레이크 포인트
+@mixin pc {
+  @media (min-width: 1024px) {
+    @content;
+  }
+}
+
+// 스크린 리더
+.blind {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+}
+
+body,
+a,
+button,
+li,
+ul {
+  font-family: $font-normal;
+  letter-spacing: -0.05rem;
+}

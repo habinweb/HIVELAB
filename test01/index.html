@@ -1,0 +1,1298 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>하이브랩 마크업 테스트 01</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <h1 class="blind">지마켓 쇼핑 카테고리</h1>
+
+    <main class="container">
+      <!-- 스마일 프레시 -->
+      <section class="market-sec">
+        <!-- 상단 카테고리 -->
+        <header class="market-sec__header font-gmarket">
+          <h2 class="market-sec__title">지금부터의 신선마켓, 스마일프레시</h2>
+          <a href="#" class="link-btn">바로가기</a>
+        </header>
+
+        <!-- 상품 카드 리스트 -->
+        <div class="sec-wrap">
+          <!-- 배너 컨테이너 -->
+          <section class="banner-sec swiper" id="fresh-slide">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="#" class="banner-item smile-fresh">
+                  <div class="banner-text-box font-gmarket">
+                    <p class="banner-category">
+                      <span class="text-bold">스마일</span>프레시
+                    </p>
+                    <h3 class="banner-title">
+                      클럽 고객은<br />
+                      매일 15% 할인
+                    </h3>
+                    <p class="banner-desc">클럽 첫 구매 시 50% 할인!</p>
+                  </div>
+
+                  <div class="banner-img-box">
+                    <img class="banner-img" src="img/fresh_banner.jpg" alt="" />
+                  </div>
+                </a>
+              </div>
+
+              <div class="swiper-slide">
+                <a href="#" class="banner-item smile-fresh">
+                  <div class="banner-text font-gmarket">
+                    <p class="banner-category">
+                      <span class="text-bold">스마일</span>배송
+                    </p>
+                    <h3 class="banner-title">
+                      알뜰하게 쇼핑하기<br />
+                      최대 40% 할인
+                    </h3>
+                    <p class="banner-desc">스타배송 "단독" 진행</p>
+                  </div>
+
+                  <div class="banner-img-box">
+                    <img class="banner-img" src="img/fresh_banner.jpg" alt="" />
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="swiper-button-prev"
+              aria-label="이전 배너 보기"
+            ></button>
+            <button
+              type="button"
+              class="swiper-button-next"
+              aria-label="다음 배너 보기"
+            ></button>
+          </section>
+
+          <!-- 탭 -->
+          <div class="tab-inner">
+            <ul class="tab-list smile-fresh">
+              <li class="tab-item">
+                <button type="button" data-tab="tab1" class="tab-button active">
+                  하나더
+                </button>
+              </li>
+              <li class="tab-item">
+                <button type="button" data-tab="tab2" class="tab-button">
+                  전단상품
+                </button>
+              </li>
+              <li class="tab-item">
+                <button type="button" data-tab="tab3" class="tab-button">
+                  오반장
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 패널 01 -->
+          <section class="product-inner active" data-content="tab1">
+            <ul class="product-list">
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/1.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">크리넥스</span>
+                          크리넥스 3겹 순수소프트 내추럴 30팩 세트
+                        </p>
+                      </div>
+                      <div class="product-price-group sale-item">
+                        <div class="origin-area">
+                          <span class="price-label" aria-hidden="true"
+                            >쿠폰적용가</span
+                          >
+                          <span class="blind">정상가</span>
+                          <del class="price-origin-border">291,200원</del>
+                        </div>
+
+                        <div class="sale-area">
+                          <span class="discount-rate"
+                            >75%<span class="blind">할인</span></span
+                          >
+                          <span class="blind">쿠폰적용가</span>
+                          <strong class="price-sale">69,890원</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/2.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          CJ 다담 순두부 찌개 양념 140g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/3.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          다담 된장찌개 양념 500g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/4.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          CJ 비비고 소고기듬뿍 설렁탕 460g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/5.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">차오차이</span>
+                          차오차이 130직화간짜장 180g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >3,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/2.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          비비고물만두 315g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+            </ul>
+          </section>
+          <!-- 패널 02 -->
+          <section class="product-inner" data-content="tab2">
+            <ul class="product-list">
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/6.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">크리넥스</span>
+                          크리넥스 3겹 순수소프트 내추럴 30팩 세트
+                        </p>
+                      </div>
+                      <div class="product-price-group sale-item">
+                        <div class="origin-area">
+                          <span class="price-label" aria-hidden="true"
+                            >쿠폰적용가</span
+                          >
+                          <span class="blind">정상가</span>
+                          <del class="price-origin-border">291,200원</del>
+                        </div>
+
+                        <div class="sale-area">
+                          <span class="discount-rate"
+                            >75%<span class="blind">할인</span></span
+                          >
+                          <span class="blind">쿠폰적용가</span>
+                          <strong class="price-sale">69,890원</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/5.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          CJ 다담 순두부 찌개 양념 140g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/4.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          다담 된장찌개 양념 500g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/3.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          CJ 비비고 소고기듬뿍 설렁탕 460g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/2.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">차오차이</span>
+                          차오차이 130직화간짜장 180g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >3,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/1.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          비비고물만두 315g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+            </ul>
+          </section>
+          <!-- 패널 03 -->
+          <section class="product-inner" data-content="tab3">
+            <ul class="product-list">
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/1.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">크리넥스</span>
+                          크리넥스 3겹 순수소프트 내추럴 30팩 세트
+                        </p>
+                      </div>
+                      <div class="product-price-group sale-item">
+                        <div class="origin-area">
+                          <span class="price-label" aria-hidden="true"
+                            >쿠폰적용가</span
+                          >
+                          <span class="blind">정상가</span>
+                          <del class="price-origin-border">291,200원</del>
+                        </div>
+
+                        <div class="sale-area">
+                          <span class="discount-rate"
+                            >75%<span class="blind">할인</span></span
+                          >
+                          <span class="blind">쿠폰적용가</span>
+                          <strong class="price-sale">69,890원</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/2.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          CJ 다담 순두부 찌개 양념 140g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/3.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">백설</span>
+                          다담 된장찌개 양념 500g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/4.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          CJ 비비고 소고기듬뿍 설렁탕 460g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >6,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/5.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">차오차이</span>
+                          차오차이 130직화간짜장 180g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >3,980<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/2.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-fresh"
+                          >2개 사면 할인</span
+                        >
+                        <p class="product-name">
+                          <span class="brand-name">비비고</span>
+                          비비고물만두 315g
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >2,380<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+            </ul>
+          </section>
+
+          <div class="section-more">
+            <a href="#" class="link-btn">하나더 상품 더보기</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 스마일 배송 -->
+      <section class="market-sec">
+        <header class="market-sec__header font-gmarket">
+          <h2 class="market-sec__title">오늘 주문 내일 도착, 스마일배송</h2>
+          <a href="#" class="link-btn">바로가기</a>
+        </header>
+
+        <div class="sec-wrap">
+          <section class="banner-sec swiper" id="delivery-slide">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="#" class="banner-item smile-delivery">
+                  <div class="banner-text font-gmarket">
+                    <p class="banner-category">
+                      <span class="text-bold">스마일</span>배송
+                    </p>
+                    <h3 class="banner-title">
+                      알뜰하게 쇼핑하기<br />
+                      최대 40% 할인
+                    </h3>
+                    <p class="banner-desc">스타배송 "단독" 진행</p>
+                  </div>
+
+                  <div class="banner-img-box">
+                    <img class="banner-img" src="img/fresh_banner.jpg" alt="" />
+                  </div>
+                </a>
+              </div>
+
+              <div class="swiper-slide">
+                <a href="#" class="banner-item smile-delivery">
+                  <div class="banner-text font-gmarket">
+                    <p class="banner-category">
+                      <span class="text-bold">스마일</span>프레시
+                    </p>
+                    <h3 class="banner-title">
+                      클럽 고객은<br />
+                      매일 15% 할인
+                    </h3>
+                    <p class="banner-desc">클럽 첫 구매 시 50% 할인!</p>
+                  </div>
+
+                  <div class="banner-img-box">
+                    <img class="banner-img" src="img/fresh_banner.jpg" alt="" />
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="swiper-button-prev"
+              aria-label="이전 배너 보기"
+            ></button>
+            <button
+              type="button"
+              class="swiper-button-next"
+              aria-label="다음 배너 보기"
+            ></button>
+          </section>
+
+          <div class="tab-inner">
+            <ul class="tab-list smile-delivery">
+              <li class="tab-item">
+                <button type="button" data-tab="tab1" class="tab-button active">
+                  베스트
+                </button>
+              </li>
+              <li class="tab-item">
+                <button type="button" data-tab="tab2" class="tab-button">
+                  무료배송
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <section class="product-inner active" data-content="tab1">
+            <ul class="product-list">
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/7.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">1</span>
+                        <p class="product-name over-clip">
+                          신라면 10입 + 안성탕면 5입 + 너구리 5입 + 짜파게티
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >26,710<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/8.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">2</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          새우깡 8봉 + 매운 새우깡 8봉
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >20,500<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/9.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">3</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          신라면+튀김우동+새우탕+오짬뽕 6입4개(총24개)
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >25,200<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/10.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">4</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">일리윤</span>
+                          일리윤 세라마이드 아토로션 528ml 2개 +증정품
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >43,000<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/11.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">5</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          신라면+튀김우동+새우탕+오짬뽕 6입4개(총24개)
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >22,200<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/12.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">6</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">웰치스</span>
+                          웰치스 제로 그레이프+체리스트로베리+샤인
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >23,000<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+            </ul>
+          </section>
+
+          <section class="product-inner" data-content="tab2">
+            <ul class="product-list">
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/12.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">1</span>
+                        <p class="product-name over-clip">
+                          신라면 10입 + 안성탕면 5입 + 너구리 5입 + 짜파게티
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >26,710<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/11.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">2</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          새우깡 8봉 + 매운 새우깡 8봉
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >20,500<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/10.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">3</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          신라면+튀김우동+새우탕+오짬뽕 6입4개(총24개)
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >25,200<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/9.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">4</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">일리윤</span>
+                          일리윤 세라마이드 아토로션 528ml 2개 +증정품
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >43,000<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/8.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">5</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">농심</span>
+                          신라면+튀김우동+새우탕+오짬뽕 6입4개(총24개)
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >22,200<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+
+              <li class="product-item">
+                <article class="product-art">
+                  <a href="#" class="product-card">
+                    <div class="product-thumb">
+                      <img class="product-img" src="img/7.webp" alt="" />
+                    </div>
+
+                    <div class="product-info">
+                      <div class="product-info-title">
+                        <span class="product-badge smile-delivery">6</span>
+                        <p class="product-name over-clip">
+                          <span class="brand-name">웰치스</span>
+                          웰치스 제로 그레이프+체리스트로베리+샤인
+                        </p>
+                      </div>
+                      <div class="product-price-group">
+                        <div class="origin-area">
+                          <span class="blind">정상가</span>
+                          <strong class="price-origin"
+                            >23,000<span class="price-text">원</span></strong
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="btn-cart"
+                    aria-label="장바구니 담기"
+                  ></button>
+                </article>
+              </li>
+            </ul>
+          </section>
+
+          <div class="section-more">
+            <a href="#" class="link-btn">베스트 상품 더보기</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/swiper.js"></script>
+  <script src="js/tab.js"></script>
+</html>

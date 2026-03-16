@@ -1,0 +1,418 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff") format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GMarketSans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+.font-gmarket {
+  font-family: "GMarketSans", sans-serif;
+}
+
+.smile-fresh {
+  --color-btn: #00c73c;
+  --color-desc: #00c73c;
+  --color-banner-bg: linear-gradient(90deg, #3a8fff 0%, #00c32d 100%);
+}
+
+.smile-delivery {
+  --color-btn: #0b0072;
+  --color-desc: #29c1fd;
+  --color-banner-bg: #3a8fff;
+}
+
+:root {
+  --color-gray: #dfdfdf;
+  --color-darkgray: #adadad;
+  --color-darkdeepgray: #747474;
+  --color-red: #d60000;
+  --font-right: #fff;
+  --font-brand: #0459d8;
+}
+
+.blind {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+}
+
+body,
+a,
+button,
+li,
+ul {
+  font-family: sans-serif;
+  letter-spacing: -0.05rem;
+}
+
+.container {
+  width: 100%;
+}
+@media (min-width: 1024px) {
+  .container {
+    display: flex;
+    width: 90%;
+    gap: 40px;
+    margin: 0 auto;
+  }
+}
+
+.market-sec {
+  width: 100%;
+  margin: 0 auto 2rem;
+  min-width: calc(465px + 2rem);
+  padding: 0 1rem;
+}
+
+.market-sec__header {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.market-sec__title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.link-btn {
+  margin-left: -10px;
+  font-size: 12px;
+  font-weight: 300;
+  padding-right: 20px;
+  position: relative;
+}
+.link-btn::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 15px;
+  height: 15px;
+  background: url("../img/btn.jpg") no-repeat center/contain;
+}
+
+#fresh-slide,
+#delivery-slide {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  --swiper-theme-color: var(--font-right);
+  --swiper-navigation-size: 35px;
+}
+
+#fresh-slide .swiper-slide {
+  box-sizing: border-box;
+}
+
+.banner-sec.swiper .swiper-button-prev {
+  left: 20px;
+}
+
+.banner-sec.swiper .swiper-button-next {
+  right: 20px;
+}
+
+.banner-item {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 2rem 4rem;
+  color: var(--font-right);
+  background: var(--color-banner-bg);
+}
+
+.banner-text-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.banner-category {
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  padding-left: 1rem;
+  position: relative;
+}
+.banner-category::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 15px;
+  height: 15px;
+  background: url("../img/smile.png") no-repeat center/contain;
+}
+
+.text-bold {
+  font-weight: 500;
+}
+
+.banner-title {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: -0.05rem;
+}
+
+.banner-desc {
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: -0.05rem;
+}
+
+.banner-img-box {
+  width: 40%;
+  aspect-ratio: 1/1;
+}
+
+.banner-img {
+  border-radius: 50%;
+}
+
+.tab-inner {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.tab-list {
+  display: flex;
+  width: 100%;
+}
+
+.tab-item {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.tab-item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 18px;
+  background-color: var(--color-gray);
+}
+
+.tab-item:last-child::after {
+  display: none;
+}
+
+.tab-button {
+  padding: 0.4rem 2.2rem;
+  border-radius: 100px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tab-button.active {
+  background: var(--color-btn);
+  color: var(--font-right);
+  font-weight: 700;
+  letter-spacing: -0.05rem;
+}
+
+.product-inner {
+  display: none;
+}
+
+.product-inner.active {
+  display: block;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.product-art {
+  position: relative;
+}
+
+.product-card {
+  display: flex;
+  gap: 15px;
+  height: 100px;
+}
+
+.product-thumb {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.product-img {
+  border: 1px solid var(--color-gray);
+  border-radius: 5px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-badge {
+  background: var(--color-desc);
+  padding: 1px 5px;
+  color: var(--font-right);
+  font-size: 0.7rem;
+  margin-bottom: 4px;
+}
+
+.product-name {
+  font-size: 0.85rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-name.over-clip {
+  line-height: 1.3;
+  display: block;
+  max-height: 2.6em;
+}
+
+.brand-name {
+  color: var(--font-brand);
+}
+
+.price-origin,
+.price-sale {
+  font-weight: 700;
+  font-family: "GMarketSans", sans-serif;
+}
+
+.price-text {
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.price-label,
+.price-origin-border {
+  color: var(--color-red);
+  font-size: 0.65rem;
+  font-weight: 500;
+  font-family: "GMarketSans", sans-serif;
+}
+
+.price-origin-border {
+  color: var(--color-darkgray);
+}
+
+.sale-area {
+  color: var(--color-red);
+  font-weight: 600;
+  line-height: 1.3;
+  font-family: "GMarketSans", sans-serif;
+}
+.sale-area .discount-rate {
+  font-weight: 500;
+}
+.sale-area .price-sale {
+  color: var(--color-red);
+}
+
+.btn-cart {
+  position: absolute;
+  top: 70px;
+  left: 70px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #fff url(../img/cart.jpg) no-repeat center/15px;
+  border: 1px solid var(--color-gray);
+}
+
+.section-more {
+  cursor: pointer;
+  margin-top: 1rem;
+  width: 100%;
+  border-radius: 50px;
+  border: 1px solid var(--color-gray);
+  padding: 0.8rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.link-btn {
+  font-weight: 500;
+  color: var(--color-darkdeepgray);
+}
+
+/*# sourceMappingURL=style.css.map */
